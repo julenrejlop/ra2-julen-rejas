@@ -1,0 +1,20 @@
+Scope 65:2 "A4 · Inicio · Desktop"
+
+Interactions (5/5):
+- interaction 65:213 @ node 65:12 "Nav / COLLECTION" | top-level 65:2 | ON_CLICK -> NAVIGATE_TO 65:66
+- interaction 65:214 @ node 65:13 "Nav / INQUIRE" | top-level 65:2 | ON_CLICK -> NAVIGATE_TO 65:113
+- interaction 65:210 @ node 65:18 "Watch card / ICEBERG" | top-level 65:2 | ON_CLICK -> NAVIGATE_TO 65:66
+- interaction 65:211 @ node 65:23 "Watch card / PURSUIT" | top-level 65:2 | ON_CLICK -> NAVIGATE_TO 65:66
+- interaction 65:212 @ node 65:29 "Watch card / GOLDEN BROWN" | top-level 65:2 | ON_CLICK -> NAVIGATE_TO 65:66
+
+Scope 65:66 "A4 · Collection · Desktop"
+
+Interactions (2/2):
+- interaction 65:217 @ node 65:75 "Nav / HOME" | top-level 65:66 | ON_CLICK -> NAVIGATE_TO 65:2
+- interaction 100:435 @ node 65:77 "Nav / INQUIRE" | top-level 65:66 | ON_CLICK -> NAVIGATE_TO 65:113
+
+Scope 65:113 "A4 · Inquire · Desktop"
+
+Interactions (2/2):
+- interaction 65:218 @ node 65:119 "Nav / HOME" | top-level 65:113 | ON_CLICK -> NAVIGATE_TO 65:2
+- interaction 65:219 @ node 65:120 "Nav / COLLECTION" | top-level 65:113 | ON_CLICK -> NAVIGATE_TO 65:66
