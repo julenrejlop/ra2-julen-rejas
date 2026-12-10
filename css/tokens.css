@@ -1,0 +1,39 @@
+:root {
+    --color-bg-header: #ffffff;
+    --color-bg-primary: #1f2428;
+    --color-bg-surface: #2a3036;
+
+    --color-text-primary: #ffffff;
+    --color-text-header: #1f2428;
+    --color-text-muted: #9ba1a8;
+
+    --color-primary: #c5b6a5;
+    --color-border-subtle: #3a4147;
+    --color-error: #d9534f;
+
+    --font-heading: "Montserrat", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+
+    --text-sm: 0.6875rem;
+    --text-base: 0.875rem;
+    --text-lg: 1rem;
+    --text-xl: 1.125rem;
+
+    --text-2xl: 1.375rem;  
+    --text-3xl: 1.625rem;  
+    --text-display: 2rem;  
+    --text-hero: 2.25rem;  
+
+    --line-height-tight: 1.2;
+    --line-height-base: 1.5;
+    --line-height-relaxed: 1.6;
+
+    --space-1: 0.5rem;
+    --space-2: 1rem;    
+    --space-3: 1.5rem;  
+    --space-4: 2rem;    
+    --space-5: 3rem;
+    --space-6: 4rem;    
+    --space-7: 5rem;    
+    --space-8: 6rem;    
+}
