@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Sport</title>
+
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body class="min-h-screen bg-[var(--color-bg-primary)] text-[var(--color-text-primary)]" >
+    <header class="site-header flex flex-col items-center gap-4 bg-[var(--color-bg-header)] p-6 text-[var(--color-text-header)]">
+        <a class="site-brand flex flex-col items-center" href="index.html">
+            <span>LAURENT FERRIER</span>
+            <span>GENEVE</span>
+        </a>
+        <nav class="flex flex-wrap justify-center gap-8" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="collection.html" aria-current="page">Collection</a>
+            <a href="inquire.html">Inquire</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="collection-intro" aria-labelledby="collection-title">
+            <p>The Grand Sport Tourbillon Collection</p>
+            <h1 id="collection-title">Three Expressions. One Tourbillon.</h1>
+            <p>Explore the details, materials and references behind each version.</p>
+        </section>
+
+        <section class="watch-details" aria-label="Grand Sport Tourbillon models">
+            <article class="watch-detail" id="iceberg">
+                <img src="mcp-export/assets/iceberg.png" alt="Grand Sport Tourbillon Iceberg with a light blue dial">
+                <div class="watch-information">
+                    <p>01 / Grand Sport Tourbillon</p>
+                    <h2>Iceberg</h2>
+                    <p>Grade 5 titanium with a cool white opaline dial and subtle blue reflections.</p>
+                    <dl>
+                        <div><dt>Case and movement</dt><dd>44 mm case · LF619.01 tourbillon</dd></div>
+                        <div><dt>Performance</dt><dd>80-hour power reserve · 100 m water resistance</dd></div>
+                        <div><dt>Price</dt><dd>175,000 CHF</dd></div>
+                        <div><dt>Reference</dt><dd>LCF044.T1.C3GC1</dd></div>
+                    </dl>
+                    <a href="inquire.html">Inquire about Iceberg</a>
+                </div>
+            </article>
+
+            <article class="watch-detail watch-detail-reverse" id="pursuit">
+                <img src="mcp-export/assets/pursuit.png" alt="Grand Sport Tourbillon Pursuit with a salmon-pink dial">
+                <div class="watch-information">
+                    <p>02 / Grand Sport Tourbillon</p>
+                    <h2>Pursuit</h2>
+                    <p>Grade 5 titanium with a warm, graduated salmon-pink opaline dial.</p>
+                    <dl>
+                        <div><dt>Case and movement</dt><dd>44 mm case · LF619.01 tourbillon</dd></div>
+                        <div><dt>Performance</dt><dd>80-hour power reserve · 100 m water resistance</dd></div>
+                        <div><dt>Price</dt><dd>175,000 CHF</dd></div>
+                        <div><dt>Reference</dt><dd>LCF044.02.T1.RN1</dd></div>
+                    </dl>
+                    <a href="inquire.html">Inquire about Pursuit</a>
+                </div>
+            </article>
+
+            <article class="watch-detail" id="golden-brown">
+                <img src="mcp-export/assets/golden-brown.png" alt="Grand Sport Tourbillon Golden Brown in rose gold with a brown dial">
+                <div class="watch-information">
+                    <p>03 / Grand Sport Tourbillon</p>
+                    <h2>Golden Brown</h2>
+                    <p>18k red gold 5N with a rich brown gradient opaline dial.</p>
+                    <dl>
+                        <div><dt>Case and movement</dt><dd>44 mm case · LF619.01 tourbillon</dd></div>
+                        <div><dt>Performance</dt><dd>80-hour power reserve · 100 m water resistance</dd></div>
+                        <div><dt>Price</dt><dd>225,000 CHF</dd></div>
+                        <div><dt>Reference</dt><dd>LCF044.R5.B1RC1</dd></div>
+                    </dl>
+                    <a href="inquire.html">Inquire about Golden Brown</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer flex flex-col items-center gap-4 border-t border-[var(--color-primary)] bg-[var(--color-bg-surface)] px-6 py-8 text-center">
+        <p>LAURENT FERRIER / GENEVE</p>
+        <nav class="flex flex-wrap justify-center gap-6" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="inquire.html">Inquire</a>
+        </nav>
+        <small>© Laurent Ferrier · Swiss fine watchmaking</small>
+    </footer>
+</body>
+</html>

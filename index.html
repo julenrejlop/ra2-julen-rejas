@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Sport</title>
+
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen bg-[var(--color-bg-primary)] text-[var(--color-text-primary)]" >
+    <header class="site-header flex flex-col items-center gap-4 bg-[var(--color-bg-header)] p-6 text-[var(--color-text-header)]">
+        <a class="site-brand flex flex-col items-center" href="index.html">
+            <span>LAURENT FERRIER</span>
+            <span>GENEVE</span>
+        </a>
+        <nav class="flex flex-wrap justify-center gap-8" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="inquire.html">Inquire</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home-collection" aria-labelledby="home-title">
+            <h1 id="home-title">The Grand Sport Collection</h1>
+
+            <div class="watch-grid">
+                <article class="watch-card">
+                    <a href="collection.html">
+                        <img src="mcp-export/assets/iceberg.png" alt="Grand Sport Tourbillon Iceberg with a light blue dial">
+                        <h2>Grand Sport Tourbillon</h2>
+                        <p>Iceberg</p>
+                    </a>
+                </article>
+
+                <article class="watch-card">
+                    <a href="collection.html">
+                        <img src="mcp-export/assets/pursuit.png" alt="Grand Sport Tourbillon Pursuit with a salmon dial">
+                        <h2>Grand Sport Tourbillon</h2>
+                        <p>Pursuit</p>
+                        <p>GPHG 2023 / Tourbillon Watch Prize</p>
+                    </a>
+                </article>
+
+                <article class="watch-card">
+                    <a href="collection.html">
+                        <img src="mcp-export/assets/golden-brown.png" alt="Grand Sport Tourbillon Golden Brown in rose gold with a brown dial">
+                        <h2>Grand Sport Tourbillon</h2>
+                        <p>Golden Brown</p>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section class="architecture" aria-labelledby="architecture-title">
+            <h2 id="architecture-title">The Architecture of Grand Sport</h2>
+
+            <article class="feature feature-main">
+                <p>01 / Case architecture</p>
+                <h3>A Cushion-Shaped Case</h3>
+                <p>A sculpted silhouette with satin-brushed surfaces and mirror-polished flanks. A contemporary interpretation of the Grand Sport profile.</p>
+            </article>
+
+            <article class="feature feature-hands">
+                <p>02</p>
+                <h3>ASSEGai Hands</h3>
+                <p>Signature hands shaped for clarity.</p>
+            </article>
+
+            <article class="feature feature-dial">
+                <p>03</p>
+                <h3>Opaline Dial</h3>
+                <p>Subtle light play across graduated tones.</p>
+            </article>
+
+            <article class="feature feature-water">
+                <p>04</p>
+                <h3>100 Metres</h3>
+                <p>Water resistance to 100 m / 10 ATM.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer flex flex-col items-center gap-4 border-t border-[var(--color-primary)] bg-[var(--color-bg-surface)] px-6 py-8 text-center">
+        <p>LAURENT FERRIER / GENEVE</p>
+        <nav class="flex flex-wrap justify-center gap-6" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="inquire.html">Inquire</a>
+        </nav>
+        <small>© Laurent Ferrier · Swiss fine watchmaking</small>
+    </footer>
+</body>
+</html>
